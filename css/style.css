@@ -1,0 +1,259 @@
+/* Saylani Mass IT Hub Custom Styles */
+:root {
+    --saylani-green: #66b032;
+    --saylani-blue: #0057a8;
+    --saylani-white: #ffffff;
+    --saylani-light-bg: #f8f9fa;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--saylani-light-bg);
+}
+
+/* Navbar Styles */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+}
+
+/* Card Styles */
+.card {
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,.15) !important;
+}
+
+.action-card {
+    cursor: pointer;
+}
+
+/* Button Styles */
+.btn {
+    border-radius: 5px;
+    font-weight: 500;
+    padding: 10px 25px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+.btn-primary {
+    background-color: var(--saylani-blue);
+    border-color: var(--saylani-blue);
+}
+
+.btn-primary:hover {
+    background-color: #004085;
+    border-color: #004085;
+}
+
+.btn-success {
+    background-color: var(--saylani-green);
+    border-color: var(--saylani-green);
+}
+
+.btn-success:hover {
+    background-color: #558b2f;
+    border-color: #558b2f;
+}
+
+/* Form Styles */
+.form-control:focus, .form-select:focus {
+    border-color: var(--saylani-green);
+    box-shadow: 0 0 0 0.25rem rgba(102, 176, 50, 0.25);
+}
+
+.input-group-text {
+    border: none;
+}
+
+/* Table Styles */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: var(--saylani-blue);
+    color: white;
+    font-weight: 500;
+    border: none;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(102, 176, 50, 0.1);
+}
+
+/* Status Badges */
+.badge {
+    padding: 8px 12px;
+    font-weight: 500;
+    border-radius: 20px;
+}
+
+.badge-pending {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.badge-found {
+    background-color: var(--saylani-green);
+    color: white;
+}
+
+.badge-lost {
+    background-color: #dc3545;
+    color: white;
+}
+
+.badge-submitted {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.badge-progress {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.badge-resolved {
+    background-color: var(--saylani-green);
+    color: white;
+}
+
+/* Alert Styles */
+.alert-success {
+    background-color: rgba(102, 176, 50, 0.1);
+    border-color: var(--saylani-green);
+    color: #2c5e1a;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, rgba(0,87,168,0.1) 0%, rgba(102,176,50,0.1) 100%);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+}
+
+/* Notification Styles */
+.notification-item {
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.notification-item:hover {
+    background-color: rgba(102, 176, 50, 0.1);
+}
+
+.notification-item.unread {
+    border-left-color: var(--saylani-green);
+    background-color: rgba(102, 176, 50, 0.05);
+}
+
+/* Admin Panel Styles */
+.list-group-item.active {
+    background-color: var(--saylani-blue);
+    border-color: var(--saylani-blue);
+}
+
+.list-group-item-action:hover {
+    background-color: rgba(102, 176, 50, 0.1);
+    color: var(--saylani-blue);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        text-align: center;
+        min-height: 400px;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .card {
+        margin-bottom: 20px;
+    }
+    
+    .table-responsive {
+        font-size: 0.9rem;
+    }
+}
+
+/* Loading Spinner */
+.spinner-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255,255,255,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--saylani-green);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--saylani-blue);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease;
+}
